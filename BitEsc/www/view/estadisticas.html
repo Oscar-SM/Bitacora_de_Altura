@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CragLog · Estadísticas</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <script src="../js/db.js"></script>
+  <script src="../js/app.js"></script>
+</head>
+<body data-page="estadisticas">
+  <main class="app">
+
+    <header class="header">
+      <div class="header-text">
+        <h1 class="title">Estadísticas</h1>
+        <p class="subtitle">Tu rendimiento local sin conexión</p>
+      </div>
+    </header>
+
+    <section class="kpi-grid">
+      <div class="kpi"><span class="stat-label">TOTAL VÍAS</span><strong class="stat-value orange" id="k-total">0</strong></div>
+      <div class="kpi"><span class="stat-label">DEPORTIVA</span><strong class="stat-value green" id="k-deportiva">0</strong></div>
+      <div class="kpi"><span class="stat-label">VÍA LARGA</span><strong class="stat-value lavender" id="k-larga">0</strong></div>
+      <div class="kpi"><span class="stat-label">OTROS</span><strong class="stat-value yellow" id="k-otros">0</strong></div>
+    </section>
+
+    <!-- DISTRIBUCIÓN DE GRADOS: el ancho de cada barra sale de --w -->
+    <section class="panel">
+      <h2 class="panel-title panel-title--lg">Distribución de Grados</h2>
+      <div id="grados"></div>
+    </section>
+
+    <!-- ACTIVIDAD MENSUAL: la altura de cada columna sale de --h -->
+    <section class="panel">
+      <h2 class="panel-title panel-title--lg" id="titulo-meses">Actividad mensual</h2>
+      <div class="months" id="meses"></div>
+    </section>
+
+    <!-- ANILLOS: el porcentaje sale de --p y el color de --c -->
+    <section class="donut-grid">
+      <div class="panel">
+        <h2 class="panel-title">Efectividad</h2>
+        <div class="donut-body" style="--c:var(--green)">
+          <div class="donut" id="anillo-enc" style="--p:0"></div>
+          <div><strong id="pct-enc">0%</strong><small>Encadenadas</small></div>
+        </div>
+      </div>
+      <div class="panel">
+        <h2 class="panel-title">A Vista</h2>
+        <div class="donut-body" style="--c:var(--orange)">
+          <div class="donut" id="anillo-vista" style="--p:0"></div>
+          <div><strong id="pct-vista">0%</strong><small>Al primer pegue</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2 class="panel-title panel-title--lg">Escuelas Más Visitadas</h2>
+      <div id="escuelas"></div>
+    </section>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="../index.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg><span>Inicio</span></a>
+      <a href="mis-vias.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 6-4 0 2-6z"/></svg><span>Mis Vías</span></a>
+      <a href="nueva-via.html" class="fab" aria-label="Añadir vía"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg></a>
+      <a href="estadisticas.html" class="nav-item active" aria-current="page"><svg class="ico" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><span>Métricas</span></a>
+      <a href="perfil.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Perfil</span></a>
+    </nav>
+
+  </main>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

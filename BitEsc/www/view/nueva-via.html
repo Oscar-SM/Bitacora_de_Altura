@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CragLog · Nueva vía</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <script src="../js/db.js"></script>
+  <script src="../js/app.js"></script>
+</head>
+<body data-page="nueva-via">
+  <main class="app">
+
+    <header class="header">
+      <a href="mis-vias.html" class="back-btn" aria-label="Volver">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      </a>
+      <div class="header-text">
+        <h1 class="title" style="font-size:20px" id="titulo">Nueva Vía</h1>
+        <p class="subtitle" id="subtitulo">Añadir registro al cuaderno</p>
+      </div>
+    </header>
+
+    <form class="form" id="form" action="#">
+
+      <div>
+        <label class="label" for="nombre">Nombre de la vía</label>
+        <input class="field" id="nombre" type="text" placeholder="Ej: La Rambla" required>
+      </div>
+
+      <div>
+        <label class="label" for="sector">Sector / Zona</label>
+        <select class="field" id="sector" required></select>
+        <p class="notes" id="sin-sectores" hidden>Antes de añadir una vía necesitas un sector. <a href="sectores.html" style="color:var(--orange)">Crear un sector</a></p>
+      </div>
+
+      <div class="form-row">
+        <div>
+          <label class="label" for="equipo">Equipamiento</label>
+          <select class="field mono" id="equipo">
+            <option>Equipada</option>
+            <option>Semiequipada</option>
+            <option>Clásica</option>
+          </select>
+        </div>
+        <div>
+          <label class="label" for="fecha">Fecha</label>
+          <input class="field" id="fecha" type="date" required>
+        </div>
+      </div>
+
+      <!-- TIPO DE VÍA: decide qué bloques se ven (data-tipo) -->
+      <div>
+        <span class="label">Tipo de vía</span>
+        <div class="segmented" role="radiogroup" aria-label="Tipo de vía">
+          <input type="radio" name="tipo" id="t-larga" value="larga" class="sr-only">
+          <label for="t-larga">Vía larga</label>
+
+          <input type="radio" name="tipo" id="t-deportiva" value="deportiva" class="sr-only" checked>
+          <label for="t-deportiva">Deportiva</label>
+
+          <input type="radio" name="tipo" id="t-otros" value="otros" class="sr-only">
+          <label for="t-otros">Otros</label>
+        </div>
+      </div>
+
+      <!-- DEPORTIVA: tabla Deportiva (grado, encadenada, a_vista) -->
+      <section class="panel specs" data-tipo="deportiva">
+        <h2 class="panel-title">DATOS DE DEPORTIVA</h2>
+        <div class="specs-grid" style="grid-template-columns:1fr">
+          <div>
+            <label class="label" for="grado-dep">Grado</label>
+            <select class="field" id="grado-dep"><option>5a</option><option>5a+</option><option>5b</option><option>5b+</option><option>5c</option><option>5c+</option><option>6a</option><option>6a+</option><option selected>6b</option><option>6b+</option><option>6c</option><option>6c+</option><option>7a</option><option>7a+</option><option>7b</option><option>7b+</option><option>7c</option><option>7c+</option><option>8a</option><option>8a+</option><option>8b</option><option>8b+</option><option>8c</option><option>8c+</option><option>9a</option><option>9a+</option></select>
+          </div>
+        </div>
+      </section>
+
+      <!-- VÍA LARGA: tabla Via_Larga (numeros_largos, tiempo, grado, grado_obligado) -->
+      <section class="panel specs" data-tipo="larga" hidden>
+        <h2 class="panel-title">ESPECIFICACIONES DE PARED</h2>
+        <div class="specs-grid">
+          <div>
+            <label class="label" for="largos">Nº de Largos</label>
+            <input class="field mono" id="largos" type="number" min="1" step="1" inputmode="numeric" placeholder="Ej: 12">
+          </div>
+          <div>
+            <label class="label" for="obligado">Grado Obligado</label>
+            <input class="field mono" id="obligado" type="text" placeholder="Ej: 6b/A1">
+          </div>
+          <div>
+            <label class="label" for="tiempo">Tiempo empleado</label>
+            <input class="field mono" id="tiempo" type="text" placeholder="Ej: 7h 45m">
+          </div>
+          <div>
+            <label class="label" for="grado">Grado</label>
+            <select class="field" id="grado">
+              <option>6a</option><option>6a+</option><option>6b</option><option>6b+</option>
+              <option>6c</option><option>6c+</option><option>7a</option><option>7a+</option>
+              <option selected>7b</option><option>7b+</option><option>7c</option><option>7c+</option>
+              <option>8a</option><option>8a+</option><option>8b</option><option>9a+</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <!-- OTROS: tabla Otro (nombre_modalidad, grado) -->
+      <section class="panel specs" data-tipo="otros" hidden>
+        <h2 class="panel-title">DATOS DE LA MODALIDAD</h2>
+        <div class="specs-grid">
+          <div>
+            <label class="label" for="modalidad">Modalidad</label>
+            <input class="field" id="modalidad" type="text" placeholder="Ej: Vía ferrata">
+          </div>
+          <div>
+            <label class="label" for="grado-otro">Grado</label>
+            <input class="field mono" id="grado-otro" type="text" placeholder="Ej: K3">
+          </div>
+        </div>
+      </section>
+
+      <!-- Encadenada / A vista: solo Deportiva -->
+      <section class="panel toggles" data-tipo="deportiva">
+        <label class="toggle">
+          <span><strong>Encadenada</strong><small>¿Conseguiste encadenar la vía?</small></span>
+          <input type="checkbox" class="switch switch--green" id="chk-encadenada" checked>
+        </label>
+        <label class="toggle">
+          <span><strong>A vista (Onsight)</strong><small>¿Ascenso limpio al primer intento?</small></span>
+          <input type="checkbox" class="switch" id="chk-avista">
+        </label>
+      </section>
+
+      <div>
+        <label class="label" for="notas">Notas adicionales</label>
+        <textarea class="field" id="notas" placeholder="Condiciones, sensaciones, beta..."></textarea>
+      </div>
+
+      <p class="error" id="error" role="alert" hidden></p>
+
+      <button type="submit" class="btn btn--primary" id="guardar">Guardar Vía</button>
+    </form>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="../index.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg><span>Inicio</span></a>
+      <a href="mis-vias.html" class="nav-item active" aria-current="page"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 6-4 0 2-6z"/></svg><span>Mis Vías</span></a>
+      <a href="nueva-via.html" class="fab" aria-label="Añadir vía"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg></a>
+      <a href="estadisticas.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><span>Métricas</span></a>
+      <a href="perfil.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Perfil</span></a>
+    </nav>
+
+  </main>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

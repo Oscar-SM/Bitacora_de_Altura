@@ -1,0 +1,272 @@
+{
+ "app": "CragLog",
+ "version": 1,
+ "seq": {
+  "Sector": 5,
+  "Via": 14
+ },
+ "Usuario": [
+  {
+   "id": 1,
+   "nombre": "Carlos",
+   "foto": null,
+   "tema": "oscuro"
+  }
+ ],
+ "Sector": [
+  {
+   "id": 1,
+   "nombre": "Siurana",
+   "foto": null,
+   "ubicacion": "Tarragona",
+   "descripcion": "Roca caliza, deportiva clásica"
+  },
+  {
+   "id": 2,
+   "nombre": "Montserrat",
+   "foto": null,
+   "ubicacion": "Barcelona",
+   "descripcion": "Macizo con vías largas y ferratas"
+  },
+  {
+   "id": 3,
+   "nombre": "Rodellar",
+   "foto": null,
+   "ubicacion": "Huesca",
+   "descripcion": null
+  },
+  {
+   "id": 4,
+   "nombre": "Chulilla",
+   "foto": null,
+   "ubicacion": "Valencia",
+   "descripcion": null
+  },
+  {
+   "id": 5,
+   "nombre": "Margalef",
+   "foto": null,
+   "ubicacion": "Tarragona",
+   "descripcion": null
+  }
+ ],
+ "Via": [
+  {
+   "id": 1,
+   "nombre": "La Rambla",
+   "id_sector": 1,
+   "equipamiento": "Equipada",
+   "fecha_insert": "2026-10-05",
+   "observaciones": "Pegue a última hora, buenas condiciones.",
+   "tipo": "Deportiva"
+  },
+  {
+   "id": 2,
+   "nombre": "L'Anarkia",
+   "id_sector": 4,
+   "equipamiento": "Equipada",
+   "fecha_insert": "2026-11-02",
+   "observaciones": "Al primer intento.",
+   "tipo": "Deportiva"
+  },
+  {
+   "id": 3,
+   "nombre": "Directa al Cosmos",
+   "id_sector": 2,
+   "equipamiento": "Semiequipada",
+   "fecha_insert": "2026-09-14",
+   "observaciones": "Salimos de madrugada.",
+   "tipo": "Via_Larga"
+  },
+  {
+   "id": 4,
+   "nombre": "Alba",
+   "id_sector": 2,
+   "equipamiento": "Clásica",
+   "fecha_insert": "2026-10-20",
+   "observaciones": null,
+   "tipo": "Via_Larga"
+  },
+  {
+   "id": 5,
+   "nombre": "Gora Kalera",
+   "id_sector": 3,
+   "equipamiento": "Equipada",
+   "fecha_insert": "2026-08-11",
+   "observaciones": "Proyecto para la próxima vez.",
+   "tipo": "Deportiva"
+  },
+  {
+   "id": 6,
+   "nombre": "Esperó de la Lluna",
+   "id_sector": 2,
+   "equipamiento": "Equipada",
+   "fecha_insert": "2026-10-04",
+   "observaciones": null,
+   "tipo": "Deportiva"
+  },
+  {
+   "id": 7,
+   "nombre": "El Pati",
+   "id_sector": 1,
+   "equipamiento": "Equipada",
+   "fecha_insert": "2026-05-09",
+   "observaciones": null,
+   "tipo": "Deportiva"
+  },
+  {
+   "id": 8,
+   "nombre": "Ferrata del Valle",
+   "id_sector": 2,
+   "equipamiento": "Equipada",
+   "fecha_insert": "2026-11-01",
+   "observaciones": "Llevar kit de ferrata.",
+   "tipo": "Otro"
+  },
+  {
+   "id": 9,
+   "nombre": "Cuesta Abajo",
+   "id_sector": 5,
+   "equipamiento": "Equipada",
+   "fecha_insert": "2026-05-23",
+   "observaciones": null,
+   "tipo": "Deportiva"
+  },
+  {
+   "id": 10,
+   "nombre": "Calentamiento",
+   "id_sector": 4,
+   "equipamiento": "Equipada",
+   "fecha_insert": "2026-03-15",
+   "observaciones": null,
+   "tipo": "Deportiva"
+  },
+  {
+   "id": 11,
+   "nombre": "La Rampa Azul",
+   "id_sector": 1,
+   "equipamiento": "Equipada",
+   "fecha_insert": "2026-11-05",
+   "observaciones": null,
+   "tipo": "Deportiva"
+  },
+  {
+   "id": 12,
+   "nombre": "Aresta Sur",
+   "id_sector": 2,
+   "equipamiento": "Semiequipada",
+   "fecha_insert": "2026-07-12",
+   "observaciones": null,
+   "tipo": "Via_Larga"
+  },
+  {
+   "id": 13,
+   "nombre": "Pared del Sol",
+   "id_sector": 3,
+   "equipamiento": "Clásica",
+   "fecha_insert": "2026-06-02",
+   "observaciones": null,
+   "tipo": "Deportiva"
+  },
+  {
+   "id": 14,
+   "nombre": "Fisura Larga",
+   "id_sector": 2,
+   "equipamiento": "Clásica",
+   "fecha_insert": "2026-04-18",
+   "observaciones": null,
+   "tipo": "Otro"
+  }
+ ],
+ "Deportiva": [
+  {
+   "id_via": 1,
+   "grado": "8a",
+   "encadenada": 1,
+   "a_vista": 0
+  },
+  {
+   "id_via": 2,
+   "grado": "7b+",
+   "encadenada": 1,
+   "a_vista": 1
+  },
+  {
+   "id_via": 5,
+   "grado": "8a+",
+   "encadenada": 0,
+   "a_vista": 0
+  },
+  {
+   "id_via": 6,
+   "grado": "6b",
+   "encadenada": 1,
+   "a_vista": 1
+  },
+  {
+   "id_via": 7,
+   "grado": "7a+",
+   "encadenada": 1,
+   "a_vista": 0
+  },
+  {
+   "id_via": 9,
+   "grado": "7c",
+   "encadenada": 1,
+   "a_vista": 0
+  },
+  {
+   "id_via": 10,
+   "grado": "5a",
+   "encadenada": 1,
+   "a_vista": 1
+  },
+  {
+   "id_via": 11,
+   "grado": "6b",
+   "encadenada": 1,
+   "a_vista": 0
+  },
+  {
+   "id_via": 13,
+   "grado": "7c+",
+   "encadenada": 0,
+   "a_vista": 0
+  }
+ ],
+ "Via_Larga": [
+  {
+   "id_via": 3,
+   "grado": "7b",
+   "numeros_largos": 12,
+   "tiempo": 465,
+   "grado_obligado": "6b/A1"
+  },
+  {
+   "id_via": 4,
+   "grado": "6a+",
+   "numeros_largos": 5,
+   "tiempo": 150,
+   "grado_obligado": null
+  },
+  {
+   "id_via": 12,
+   "grado": "6c",
+   "numeros_largos": 4,
+   "tiempo": 180,
+   "grado_obligado": "6b"
+  }
+ ],
+ "Otro": [
+  {
+   "id_via": 8,
+   "nombre_modalidad": "Vía ferrata",
+   "grado": "K3"
+  },
+  {
+   "id_via": 14,
+   "nombre_modalidad": "Escalada clásica",
+   "grado": "V+"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Bitácora de Altura</string>
+    <string name="title_activity_main">Bitácora de Altura</string>
+    <string name="package_name">com.oscar.bitacoradealtura</string>
+    <string name="custom_url_scheme">com.oscar.bitacoradealtura</string>
+</resources>

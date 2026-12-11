@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CragLog · Mis sectores</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <script src="../js/db.js"></script>
+  <script src="../js/app.js"></script>
+</head>
+<body data-page="sectores">
+  <main class="app">
+
+    <header class="header">
+      <a href="perfil.html" class="back-btn" aria-label="Volver">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      </a>
+      <div class="header-text">
+        <h1 class="title" style="font-size:20px">Mis Sectores</h1>
+        <p class="subtitle" id="sub">Gestiona y añade escuelas locales</p>
+      </div>
+    </header>
+
+    <div class="section-head">
+      <h3 style="font-size:12px">Zonas Registradas</h3>
+      <span id="contador"></span>
+    </div>
+
+    <p class="error" id="error-lista" role="alert" hidden></p>
+    <div id="lista"></div>
+
+    <form class="panel form" id="form" style="margin-top:16px" action="#">
+      <h2 class="panel-title panel-title--lg" style="margin:0">Añadir Nuevo Sector</h2>
+
+      <div>
+        <label class="label" for="escuela">Nombre de la Escuela / Sector</label>
+        <input class="field" id="escuela" type="text" placeholder="Ej: Margalef, Chulilla..." required>
+      </div>
+
+      <div>
+        <label class="label" for="ubicacion">Ubicación</label>
+        <input class="field" id="ubicacion" type="text" placeholder="Ej: Tarragona">
+      </div>
+
+      <div>
+        <label class="label" for="descripcion">Descripción (opcional)</label>
+        <textarea class="field" id="descripcion" placeholder="Tipo de roca, accesos..."></textarea>
+      </div>
+
+      <div>
+        <span class="label">Foto del Sector (se mostrará en Detalle de Vía)</span>
+        <label class="upload">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg>
+          <strong>Subir Foto de Galería o Cámara</strong>
+          <small id="foto-nombre">Formatos JPG o PNG (Max 5MB)</small>
+          <input type="file" id="foto" class="sr-only" accept="image/png, image/jpeg">
+        </label>
+      </div>
+
+      <p class="error" id="error" role="alert" hidden></p>
+
+      <button type="submit" class="btn btn--primary">Guardar Escuela</button>
+    </form>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="../index.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg><span>Inicio</span></a>
+      <a href="mis-vias.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 6-4 0 2-6z"/></svg><span>Mis Vías</span></a>
+      <a href="nueva-via.html" class="fab" aria-label="Añadir vía"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg></a>
+      <a href="estadisticas.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><span>Métricas</span></a>
+      <a href="perfil.html" class="nav-item active" aria-current="page"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Perfil</span></a>
+    </nav>
+
+  </main>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

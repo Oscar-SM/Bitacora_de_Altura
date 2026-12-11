@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CragLog · Mi perfil</title>
+  <link rel="stylesheet" href="../CSS/style.css">
+  <script src="../js/db.js"></script>
+  <script src="../js/app.js"></script>
+</head>
+<body data-page="perfil">
+  <main class="app">
+
+    <header class="header">
+      <div class="header-text">
+        <h1 class="title">Mi Perfil</h1>
+        <p class="subtitle">Ajustes de cuaderno sin conexión</p>
+      </div>
+    </header>
+
+    <section class="panel profile-card">
+      <label class="avatar" id="avatar" for="foto-input" title="Cambiar foto">
+        <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+        <input type="file" id="foto-input" class="sr-only" accept="image/png, image/jpeg">
+      </label>
+      <h2 id="nombre-mostrado"></h2>
+      <p id="descripcion"></p>
+    </section>
+
+    <section class="panel">
+      <label class="label" for="nombre">Tu nombre</label>
+      <input class="field" id="nombre" type="text" maxlength="40" autocomplete="name">
+    </section>
+
+    <p id="aviso" role="status" hidden></p>
+
+    <a href="sectores.html" class="panel link-card">
+      <div class="link-top">
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 22s8-7 8-12a8 8 0 10-16 0c0 5 8 12 8 12z"/><circle cx="12" cy="10" r="3"/></svg>
+        Gestionar Mis Sectores
+        <svg class="ico" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+      </div>
+      <p>Añade zonas de escalada locales con foto personalizada.</p>
+    </a>
+
+    <h2 class="section-label">PERSONALIZACIÓN DE ESTILO</h2>
+    <div class="themes" role="radiogroup" aria-label="Tema">
+      <input type="radio" name="tema" id="th-oscuro" value="oscuro" class="sr-only">
+      <label for="th-oscuro" class="theme theme--dark">
+        <span class="theme-preview"></span>
+        <span class="theme-name">Oscuro</span>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+      </label>
+
+      <input type="radio" name="tema" id="th-montana" value="montana" class="sr-only">
+      <label for="th-montana" class="theme theme--brown">
+        <span class="theme-preview"></span>
+        <span class="theme-name">Montaña</span>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+      </label>
+
+      <input type="radio" name="tema" id="th-libreta" value="libreta" class="sr-only">
+      <label for="th-libreta" class="theme theme--paper">
+        <span class="theme-preview"></span>
+        <span class="theme-name">Libreta</span>
+        <svg class="ico" viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+      </label>
+    </div>
+
+    <h2 class="section-label">DATOS LOCALES (100% OFFLINE)</h2>
+    <section class="panel menu-list">
+      <button type="button" class="menu-row" id="exportar">
+        Exportar copia de seguridad (JSON)
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+      </button>
+      <button type="button" class="menu-row" id="importar">
+        Importar datos desde archivo
+        <svg class="ico" viewBox="0 0 24 24"><path d="M12 15V3M7 8l5-5 5 5M5 21h14"/></svg>
+      </button>
+      <input type="file" id="importar-input" class="sr-only" accept=".json,application/json">
+    </section>
+
+    <section class="panel about">
+      <h3>Sobre CragLog</h3>
+      <p>Desarrollado por y para escaladores. Todos tus registros se guardan localmente en el dispositivo. No requiere conexión ni registro en línea.</p>
+      <div class="about-foot">
+        <span>Versión offline activa</span>
+        <span class="mono">v1.0</span>
+      </div>
+    </section>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="../index.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg><span>Inicio</span></a>
+      <a href="mis-vias.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 6-4 0 2-6z"/></svg><span>Mis Vías</span></a>
+      <a href="nueva-via.html" class="fab" aria-label="Añadir vía"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg></a>
+      <a href="estadisticas.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><span>Métricas</span></a>
+      <a href="perfil.html" class="nav-item active" aria-current="page"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Perfil</span></a>
+    </nav>
+
+  </main>
+  <script src="../js/pages.js"></script>
+</body>
+</html>

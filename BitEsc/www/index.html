@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bitácora de Altura</title>
+  <link rel="stylesheet" href="./CSS/style.css">
+  <script src="./js/db.js"></script>
+  <script src="./js/app.js"></script>
+</head>
+<body data-page="inicio">
+  <main class="app">
+
+    <header class="header">
+      <div>
+        <h1 class="logo">Bitácora de Altura</h1>
+        <p class="tagline">No pierdas tus memorias</p>
+      </div>
+    </header>
+
+    <section class="hero">
+      <h2 id="saludo"></h2>
+      <p id="mensaje"></p>
+
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-label">TOTAL VÍAS</span>
+          <strong class="stat-value orange" id="total">0</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">ESTE MES</span>
+          <strong class="stat-value" id="este-mes">0</strong>
+        </div>
+        <div class="stat">
+          <span class="stat-label">GRADO MÁX</span>
+          <strong class="stat-value green" id="grado-max">—</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="activity">
+      <div class="section-head">
+        <h3>Tus 7 vías más duras</h3>
+        <a href="./view/mis-vias.html">Ver todo</a>
+      </div>
+      <div id="top-vias"></div>
+    </section>
+
+    <aside class="quote">
+      <h5>REGLA DEL DÍA</h5>
+      <p>"El mejor escalador no es el que sube la vía más difícil, sino el que más se divierte escalando." — Alex Lowe</p>
+    </aside>
+
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="./index.html" class="nav-item active" aria-current="page"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg><span>Inicio</span></a>
+      <a href="./view/mis-vias.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 6-4 0 2-6z"/></svg><span>Mis Vías</span></a>
+      <a href="./view/nueva-via.html" class="fab" aria-label="Añadir vía"><svg class="ico" viewBox="0 0 24 24"><path d="M2 20L9 6l4 7 3-4 6 11z"/></svg></a>
+      <a href="./view/estadisticas.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></svg><span>Métricas</span></a>
+      <a href="./view/perfil.html" class="nav-item"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg><span>Perfil</span></a>
+    </nav>
+
+  </main>
+  <script src="./js/pages.js"></script>
+</body>
+</html>
