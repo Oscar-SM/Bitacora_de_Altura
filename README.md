@@ -1,4 +1,4 @@
-# 🧗 CragLog · Bitácora de Altura
+# 🧗 Bitácora de Altura
 
 > *No pierdas tus memorias.*
 
